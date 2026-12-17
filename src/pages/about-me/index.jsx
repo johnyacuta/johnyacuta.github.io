@@ -22,6 +22,30 @@ import { travelDestinations } from './travel.js';
 const getSidebarLinkClass = ({ isActive }) =>
   `about-sidebar-link${isActive ? ' active' : ''}`;
 
+const travelDestinationGroups = travelDestinations.reduce(
+  (groups, destination) => {
+    const year =
+      destination.yearVisited ?? destination.visited?.match(/\d{4}/)?.[0];
+    const previousGroup = groups.at(-1);
+
+    if (previousGroup?.year === year) {
+      previousGroup.destinations.push(destination);
+    } else {
+      groups.push({ year, destinations: [destination] });
+    }
+
+    return groups;
+  },
+  []
+);
+const latestTravelYear = travelDestinationGroups.reduce(
+  (latestYear, group) =>
+    latestYear === undefined || Number(group.year) > Number(latestYear)
+      ? group.year
+      : latestYear,
+  undefined
+);
+
 function AboutMe() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
@@ -157,11 +181,23 @@ export function TravelPage() {
       <h1 className="page-heading">{travelTitle}</h1>
       <div className="about-page-content">
         <TravelContent />
-        <div className="travel-card-grid">
-          {travelDestinations.map((destination) => (
-            <TravelCard key={destination.destination} {...destination} />
-          ))}
-        </div>
+        {travelDestinationGroups.map((group) => (
+          <details
+            className="travel-year-group"
+            key={group.year}
+            aria-labelledby={`travel-year-${group.year}`}
+            open={group.year === latestTravelYear ? true : undefined}
+          >
+            <summary>
+              <h2 id={`travel-year-${group.year}`}>{group.year}</h2>
+            </summary>
+            <div className="travel-card-grid">
+              {group.destinations.map((destination) => (
+                <TravelCard key={destination.destination} {...destination} />
+              ))}
+            </div>
+          </details>
+        ))}
       </div>
     </>
   );
