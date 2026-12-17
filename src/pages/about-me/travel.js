@@ -3,6 +3,7 @@ export const travelDestinations = [
     destination: 'Prague, Czech Republic',
     image: '/pages/about-me/travel/prague.jpg',
     visited: 'August - September 2026',
+    yearVisited: 2026,
     description:
       "Prague was probably my favorite city I've visited so far. I loved the medieval Gothic architecture; seeing it in person was breathtaking.",
     recommendations: [
@@ -58,6 +59,7 @@ export const travelDestinations = [
     destination: 'Munich, Germany',
     image: '/pages/about-me/travel/munich.jpg',
     visited: 'August - September 2026',
+    yearVisited: 2026,
     description: 'Munich just had the best Bavarian beer ever in the world full stop. The Marienplatz in Munich was our favorite spot to visit and we also saw family while we were there!',
     recommendations: [
       {
@@ -112,6 +114,7 @@ export const travelDestinations = [
     destination: 'Vienna, Austria',
     image: '/pages/about-me/travel/vienna.jpg',
     visited: 'August - September 2026',
+    yearVisited: 2026,
     description: 'Vienna was full of beautiful palaces and gardens both of which we visited and dined in everday while we were there.',
     recommendations: [
       {
@@ -170,6 +173,7 @@ export const travelDestinations = [
     destination: 'Paris, France',
     image: '/pages/about-me/travel/paris.jpg',
     visited: 'February - March 2025',
+    yearVisited: 2025,
     description: 'Paris had one of my favorite architectures throughout Europe - Parisian. The city was big and charming with so much to do and explore. The city took my breath away around every corner.',
     recommendations: [
       {
@@ -236,6 +240,7 @@ export const travelDestinations = [
     destination: 'Madrid, Spain',
     image: '/pages/about-me/travel/madrid.jpg',
     visited: 'February - March 2025',
+    yearVisited: 2025,
     description: 'Madrid was so lively and sprited at day and especially at night. The city was filled with museums and sites to see especially the surrounding areas like Toledo and Segovia.',
     recommendations:[
       {
@@ -298,6 +303,7 @@ export const travelDestinations = [
     destination: 'Segovia, Spain',
     image: '/pages/about-me/travel/segovia.jpg',
     visited: 'February - March 2025',
+    yearVisited: 2025,
     description: 'Segovia was such an awesome town because it has the castle where Christopher Columbus sought funding and got approved for. Also, it has the worlds best looking and functioning Roman aquaduct.',
     recommendations: [
       {
@@ -332,6 +338,7 @@ export const travelDestinations = [
     destination: 'Toledo, Spain',
     image: '/pages/about-me/travel/toledo.jpg',
     visited: 'February - March 2025',
+    yearVisited: 2025,
     description: 'Toledo was a picturesque Spanish city that was very much like a fairytale. Just quaint. The entire city is a UNESCO World Heritage Site.',
     recommendations: [
       {
@@ -370,6 +377,7 @@ export const travelDestinations = [
     destination: 'London, United Kingdom',
     image: '/pages/about-me/travel/london.jpg',
     visited: 'July 2024',
+    yearVisited: 2024,
     description: 'London has a special place in my list of favorites because of its pub culture. There is nowhere else on Earth that has the pub culture that London provides.',
     recommendations: [
       {
@@ -432,6 +440,7 @@ export const travelDestinations = [
     destination: 'Brussels, Belgium',
     image: '/pages/about-me/travel/brussels.jpg',
     visited: 'July 2024',
+    yearVisited: 2024,
     description: 'Brussels had the most beautiful plaza I have ever seen with surrounding buildings containing actual gold in smoe of the paint. It is a showstopper for sure.',
     recommendations: [
       {
@@ -490,6 +499,7 @@ export const travelDestinations = [
     destination: 'Cologne, Germany',
     image: '/pages/about-me/travel/cologne.jpg',
     visited: 'July 2024',
+    yearVisited: 2024,
     description: 'Cologne was amazing in outdoor beer and food activities. The art museum was also awesome to check out. It had a beautiful atmosphere where homes embraced living in front of the river.',
     recommendations: [
       {
