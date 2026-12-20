@@ -4,7 +4,6 @@ export const hikingDestinations = [
     image: '/pages/about-me/hiking/auburn-ca.jpg',
     visited: '2024 - Present',
     yearVisited: 2024,
-    description: "",
     recommendations: [
       {
         category: 'Information',
@@ -25,5 +24,22 @@ export const hikingDestinations = [
         ]
       }
     ]
-  }
+  },
+  {
+    destination: 'Beale Falls Trailhead in Penn Valley, California',
+    image: '/pages/about-me/hiking/penn-valley-ca.jpg',
+    visited: '2024 - Present',
+    yearVisited: 2024,
+    recommendations: [
+      {
+        category: 'Information',
+        items: [
+          {
+            name: 'Beale Falls Trailhead Google Maps link',
+            url: 'https://maps.app.goo.gl/JRhJ2dQeXHBvJn5F7'
+          }
+        ]
+      }
+    ]
+  },
 ];
