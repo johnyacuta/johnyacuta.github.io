@@ -4,8 +4,8 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import Home from '../pages/home';
 import Projects from '../pages/projects';
-import TravelCard from '../components/cards/travel-card';
-import { travelDestinations } from '../pages/about-me/travel.js';
+import DestinationCard from '../components/cards/destination-card';
+import { travelDestinations } from '../pages/about-me/travel/travel.js';
 import { personalProjects } from '../pages/projects/personal-projects.js';
 import { workProjects } from '../pages/projects/work-projects.js';
 import AboutMe, {
@@ -13,6 +13,7 @@ import AboutMe, {
   HomebrewingPage,
   TechnologyPage,
   TravelPage,
+  SkiingPage,
 } from '../pages/about-me';
 
 afterEach(cleanup);
@@ -26,6 +27,7 @@ function renderAboutRoute(path) {
           <Route path="technology" element={<TechnologyPage />} />
           <Route path="homebrewing" element={<HomebrewingPage />} />
           <Route path="travel" element={<TravelPage />} />
+          <Route path="skiing" element={<SkiingPage />} />
         </Route>
       </Routes>
     </MemoryRouter>
@@ -161,9 +163,9 @@ describe('site pages', () => {
     );
   });
 
-  it('renders multiple places and restaurants in a travel card', () => {
+  it('renders multiple places and restaurants in a destination card', () => {
     render(
-      <TravelCard
+      <DestinationCard
         destination="Sample destination"
         image="/sample.jpg"
         visited="May 2026"
@@ -213,6 +215,12 @@ describe('site pages', () => {
         });
       });
     });
+  });
+
+  it('renders the Skiing page section', () => {
+    renderAboutRoute('/about-me/skiing');
+
+    expect(screen.getByRole('heading', { name: 'Skiing' })).toBeInTheDocument();
   });
 
   it('has complete personal and work project data', () => {

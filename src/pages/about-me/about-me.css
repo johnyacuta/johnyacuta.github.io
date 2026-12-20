@@ -50,13 +50,13 @@
   padding-top: 1rem;
 }
 
-.travel-card-grid {
+.destination-card-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.25rem;
 }
 
-.travel-year-group {
+.destination-year-group {
   overflow: hidden;
   margin-top: 1.25rem;
   border: 1px solid #dee2e6;
@@ -64,11 +64,11 @@
   background: #fff;
 }
 
-.travel-year-group + .travel-year-group {
+.destination-year-group + .destination-year-group {
   margin-top: 1.25rem;
 }
 
-.travel-year-group > summary {
+.destination-year-group > summary {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -78,11 +78,11 @@
   background: #f8f9fa;
 }
 
-.travel-year-group > summary::-webkit-details-marker {
+.destination-year-group > summary::-webkit-details-marker {
   display: none;
 }
 
-.travel-year-group > summary::before {
+.destination-year-group > summary::before {
   flex: 0 0 1.25rem;
   content: "+";
   font-size: 1.25rem;
@@ -90,27 +90,27 @@
   text-align: center;
 }
 
-.travel-year-group[open] > summary::before {
+.destination-year-group[open] > summary::before {
   content: "-";
 }
 
-.travel-year-group > summary:focus-visible {
+.destination-year-group > summary:focus-visible {
   outline: 3px solid #86b7fe;
   outline-offset: -3px;
 }
 
-.travel-year-group > summary h2 {
+.destination-year-group > summary h2 {
   margin: 0;
   font-size: 1.65rem;
   font-weight: 700;
   line-height: 1.2;
 }
 
-.travel-year-group[open] > summary {
+.destination-year-group[open] > summary {
   border-bottom: 1px solid #dee2e6;
 }
 
-.travel-year-group > .travel-card-grid {
+.destination-year-group > .destination-card-grid {
   padding: 1.25rem;
 }
 

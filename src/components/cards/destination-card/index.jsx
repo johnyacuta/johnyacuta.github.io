@@ -1,18 +1,18 @@
-import './travel-card.css';
+import './destination-card.css';
 
-function TravelCard({ destination, image, visited, description, recommendations }) {
+function DestinationCard({ destination, image, visited, description, recommendations }) {
   return (
-    <article className="travel-card">
-      <img className="travel-card-image" src={image} alt={destination} />
-      <div className="travel-card-body">
+    <article className="destination-card">
+      <img className="destination-card-image" src={image} alt={destination} />
+      <div className="destination-card-body">
         <h2>{destination}</h2>
-        <p className="travel-card-visited">
+        <p className="destination-card-visited">
           <strong>Visited:</strong> {visited}
         </p>
         <p>{description}</p>
-        <div className="travel-card-recommendations">
+        <div className="destination-card-recommendations">
           {recommendations.map(({ category, items }) => (
-            <section className="travel-card-recommendation" key={category}>
+            <section className="destination-card-recommendation" key={category}>
               <h3>{category}</h3>
               <ul>
                 {items.map(({ name, url, description: details }) => (
@@ -30,4 +30,4 @@ function TravelCard({ destination, image, visited, description, recommendations 
   );
 }
 
-export default TravelCard;
+export default DestinationCard;
