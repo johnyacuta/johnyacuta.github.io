@@ -20,6 +20,8 @@ import TravelContent, { title as travelTitle } from './travel/travel.mdx';
 import { travelDestinations } from './travel/travel.js';
 import SkiingContent, { title as skiingTitle } from './skiing/skiing.mdx';
 import { skiingDestinations } from './skiing/skiing.js';
+import HikingContent, { title as hikingTitle } from './hiking/hiking.mdx';
+import { hikingDestinations } from './hiking/hiking.js';
 
 const getSidebarLinkClass = ({ isActive }) =>
   `about-sidebar-link${isActive ? ' active' : ''}`;
@@ -110,6 +112,13 @@ function AboutMe() {
                 className={getSidebarLinkClass}
               >
                 Skiing
+              </NavLink>
+              <NavLink
+                to="/about-me/hiking"
+                onClick={() => setIsSidebarOpen(false)}
+                className={getSidebarLinkClass}
+              >
+                Hiking
               </NavLink>
             </nav>
           </div>
@@ -220,6 +229,22 @@ export function SkiingPage() {
         <SkiingContent />
         <div className="destination-card-grid">
           {skiingDestinations.map((destination) => (
+            <DestinationCard key={destination.destination} {...destination} />
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}
+
+export function HikingPage() {
+  return (
+    <>
+      <h1 className="page-heading">{hikingTitle}</h1>
+      <div className="about-page-content">
+        <HikingContent />
+        <div className="destination-card-grid">
+          {hikingDestinations.map((destination) => (
             <DestinationCard key={destination.destination} {...destination} />
           ))}
         </div>
