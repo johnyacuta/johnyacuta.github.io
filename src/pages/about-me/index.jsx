@@ -5,21 +5,21 @@ import Col from 'react-bootstrap/Col';
 import { NavLink, Outlet } from 'react-router-dom';
 import BeerCard from '../../components/cards/beer-card';
 import AboutMeContent, { title } from './index.mdx';
-import HomebrewingContent, { title as homebrewingTitle } from './homebrewing.mdx';
-import { beers } from './homebrewing.js';
+import HomebrewingContent, { title as homebrewingTitle } from './homebrewing/homebrewing.mdx';
+import { beers } from './homebrewing/homebrewing.js';
 import TechnologyContent, {
   intro as technologyIntro,
   title as technologyTitle
-} from './technology.mdx';
-import { technologyGroups } from './technology.js';
+} from './technology/technology.mdx';
+import { technologyGroups } from './technology/technology.js';
 import TechnologyHighlightCard from '../../components/cards/technology-highlight-card';
 import DestinationCard from '../../components/cards/destination-card';
 import '../page.css';
 import './about-me.css';
-import TravelContent, { title as travelTitle } from './travel.mdx';
-import { travelDestinations } from './travel.js';
-import SkiingContent, { title as skiingTitle } from './skiing.mdx';
-import { skiingDestinations } from './skiing.js';
+import TravelContent, { title as travelTitle } from './travel/travel.mdx';
+import { travelDestinations } from './travel/travel.js';
+import SkiingContent, { title as skiingTitle } from './skiing/skiing.mdx';
+import { skiingDestinations } from './skiing/skiing.js';
 
 const getSidebarLinkClass = ({ isActive }) =>
   `about-sidebar-link${isActive ? ' active' : ''}`;
