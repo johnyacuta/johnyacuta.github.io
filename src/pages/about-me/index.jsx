@@ -19,7 +19,6 @@ import './about-me.css';
 import TravelContent, { title as travelTitle } from './travel/travel.mdx';
 import { travelDestinations } from './travel/travel.js';
 import SkiingContent, { title as skiingTitle } from './skiing/skiing.mdx';
-import { skiingDestinations } from './skiing/skiing.js';
 import HikingContent, { title as hikingTitle } from './hiking/hiking.mdx';
 
 const getSidebarLinkClass = ({ isActive }) =>
@@ -226,11 +225,6 @@ export function SkiingPage() {
       <h1 className="page-heading">{skiingTitle}</h1>
       <div className="about-page-content">
         <SkiingContent />
-        <div className="destination-card-grid">
-          {skiingDestinations.map((destination) => (
-            <DestinationCard key={destination.destination} {...destination} />
-          ))}
-        </div>
       </div>
     </>
   );
