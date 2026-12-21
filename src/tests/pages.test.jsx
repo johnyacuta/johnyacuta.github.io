@@ -14,6 +14,7 @@ import AboutMe, {
   TechnologyPage,
   TravelPage,
   SkiingPage,
+  HikingPage,
 } from '../pages/about-me';
 
 afterEach(cleanup);
@@ -28,6 +29,7 @@ function renderAboutRoute(path) {
           <Route path="homebrewing" element={<HomebrewingPage />} />
           <Route path="travel" element={<TravelPage />} />
           <Route path="skiing" element={<SkiingPage />} />
+          <Route path="hiking" element={<HikingPage />} />
         </Route>
       </Routes>
     </MemoryRouter>
@@ -221,6 +223,12 @@ describe('site pages', () => {
     renderAboutRoute('/about-me/skiing');
 
     expect(screen.getByRole('heading', { name: 'Skiing' })).toBeInTheDocument();
+  });
+
+  it('renders the Hiking page section', () => {
+    renderAboutRoute('/about-me/hiking');
+
+    expect(screen.getByRole('heading', { name: 'Hiking' })).toBeInTheDocument();
   });
 
   it('has complete personal and work project data', () => {
