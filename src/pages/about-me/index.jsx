@@ -6,13 +6,14 @@ import { NavLink, Outlet } from 'react-router-dom';
 import AboutMeContent, { title } from './index.mdx';
 import '../page.css';
 import './about-me.css';
-import { HomebrewingPage } from './homebrewing';
 import { HikingPage } from './hiking';
+import { HomebrewingPage } from './homebrewing';
+import { PaddleboardingPage } from './paddleboarding';
 import { SkiingPage } from './skiing';
 import { TechnologyPage } from './technology';
 import { TravelPage } from './travel';
 
-export { HikingPage, HomebrewingPage, SkiingPage, TechnologyPage, TravelPage };
+export { HikingPage, HomebrewingPage, PaddleboardingPage, SkiingPage, TechnologyPage, TravelPage };
 
 const getSidebarLinkClass = ({ isActive }) =>
   `about-sidebar-link${isActive ? ' active' : ''}`;
@@ -86,6 +87,13 @@ function AboutMe() {
                 className={getSidebarLinkClass}
               >
                 Hiking
+              </NavLink>
+              <NavLink
+                to="/about-me/paddleboarding"
+                onClick={() => setIsSidebarOpen(false)}
+                className={getSidebarLinkClass}
+              >
+                Paddleboarding
               </NavLink>
             </nav>
           </div>

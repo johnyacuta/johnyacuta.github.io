@@ -9,6 +9,7 @@ import AboutMe, {
   TravelPage,
   SkiingPage,
   HikingPage,
+  PaddleboardingPage,
 } from "./pages/about-me";
 import Footer from "./components/footer";
 import './App.css';
@@ -36,6 +37,7 @@ function App() {
               <Route path="travel" element={<TravelPage />} />
               <Route path="skiing" element={<SkiingPage />} />
               <Route path="hiking" element={<HikingPage />} />
+              <Route path="paddleboarding" element={<PaddleboardingPage />} />
             </Route>
           </Routes>
         </main>
